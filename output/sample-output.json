@@ -1,0 +1,56 @@
+{
+    "emails": [
+        "d*******@si.alueducation.com",
+        "h****@bad_domain",
+        "i*******************@gmail.com",
+        "m********@alumni.alueducation.com",
+        "s************@gmail.com",
+        "s*************@alueducation.com",
+        "s**************@yahoo.com"
+    ],
+    "alu_emails": [
+        "infra.team@si.alueducation.com",
+        "michael.k@alumni.alueducation.com",
+        "sarah.johnson@alueducation.com"
+    ],
+    "urls": [
+        "http://careers.example.org/profile?id=928",
+        "https://docs.python.org/3/library/re.html",
+        "https://secure.example.com",
+        "https://si.alueducation.com/dashboard",
+        "https://www.alueducation.com"
+    ],
+    "phone_numbers": [
+        "+1-202-555-0199",
+        "+250 788 456 123",
+        "(202) 555-0188"
+    ],
+    "credit_cards": [
+        "***********0009",
+        "************0004",
+        "************1111"
+    ],
+    "html_tags": [
+        "</a>",
+        "</div>",
+        "<a href=\"https://secure.example.com\">",
+        "<div class=\"container\">",
+        "<script>",
+        "</script>"
+    ],
+    "security_flags": [
+        "<script>alert('xss attack')</script>",
+        "DROP TABLE",
+        "'",
+        "OR",
+        ";"
+    ],
+    "summary": {
+        "total_emails": 7,
+        "total_alu_emails": 3,
+        "total_urls": 5,
+        "total_phone_numbers": 3,
+        "total_credit_cards": 3,
+        "suspicious_items_detected": 5
+    }
+   }

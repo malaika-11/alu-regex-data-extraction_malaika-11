@@ -1,0 +1,48 @@
+=== External CRM Import Log ===
+Generated: 2026-05-24
+Source: Third-party Support API
+
+Employee Records
+-----------------
+Name: Sarah Johnson
+Official Email: sarah.johnson@alueducation.com
+Backup Email: sarah_j92@gmail.com
+Website: https://www.alueducation.com
+Phone: +250 788 456 123
+
+Name: Michael Karekezi
+Alumni Contact: michael.k@alumni.alueducation.com
+Linked Website: http://careers.example.org/profile?id=928
+Phone: (202) 555-0188
+
+Name: DevOps Team
+SI Email: infra.team@si.alueducation.com
+Portal: https://si.alueducation.com/dashboard
+Emergency Contact: +1-202-555-0199
+
+Billing Information
+-------------------
+Primary Visa: 4111-1111-1111-1111
+Secondary Mastercard: 5500 0000 0000 0004
+Corporate Card: 340000000000009
+
+Additional Notes
+----------------
+Temporary Email: support-team99@yahoo.com
+Documentation URL: https://docs.python.org/3/library/re.html
+
+Potentially Malicious or Invalid Data
+-------------------------------------
+<script>alert('xss attack')</script>
+admin' OR '1'='1
+DROP TABLE users;
+invalid-email@@gmail..com
+hello@bad_domain
+1234-5678-9999-0000
+https//missing-colon.com
+4111-1111-1111
+
+HTML Fragments Returned by API
+------------------------------
+<div class="container">Welcome</div>
+<a href="https://secure.example.com">Secure Link</a>
